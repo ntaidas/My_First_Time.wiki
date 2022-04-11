@@ -13,15 +13,22 @@
     <li>Elements and Tags</li>
     <li>HTML Boilerplate</li>
     <li>Lists</li>
-    <li>Links and images</li>
+    <li>Hyperlinks and images</li>
     <li>Attributes and HTML entities</li>
+    <li>Div, classes and ids</li>
+    <li>External, Internal and Inline Css. Linking .css file </li>
+    <li>Buttons</li>
     <li><em>Work in progress...</em></li>
   </ol>
 </li>
 <li><strong>CSS</strong>
-  <ul>
-     <li><em>Work in Progress...</em></li>
-  </ul>
+  <ol>
+    <li>Selectors, attributes and values</li>
+    <li>Typography, colours </li>
+    <li>Chaining, grouping selectors and Descendent Combinator</li>
+    <li>Cascades - Specificity ,inheritance and rule order</li>
+    <li><em>Work in progress...</em></li>
+  </ol>
 </li>
 <li><strong>JAVASCRIPT</strong>
   <ul>
